@@ -1,0 +1,19 @@
+[project]
+name = "personal-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "logfire>=4.22.0",
+    "pydantic-ai-slim[openrouter]>=1.56.0",
+    "pydantic-ai[examples]>=1.56.0",
+]
+
+[project.scripts]
+magick-ai = "main:main"
+
+[dependency-groups]
+dev = [
+    "ruff",
+]
